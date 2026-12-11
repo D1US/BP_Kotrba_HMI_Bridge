@@ -88,9 +88,9 @@ SYM_MODE = ('.BMODE', BOOL)
 
 # --- Auto-mode buttons (momentary: TRUE while held)
 COMMAND_SYMBOLS = {
-    'start': ('.BSTART', BOOL),
-    'stop':  ('.BSTOP', BOOL),
-    'reset': ('.BRESET', BOOL),              # TODO: real name
+    'start': ('.GAUTOMATICCONTROLS.BSTART', BOOL),
+    'stop':  ('.GAUTOMATICCONTROLS.BSTOP', BOOL),
+    'reset': ('.GAUTOMATICCONTROLS.BRESET', BOOL),              # TODO: real name
 }
 
 # --- Clear log trigger (pulsed TRUE -> FALSE by the bridge)
@@ -98,36 +98,36 @@ SYM_CLEAR_LOG = ('.BCLEAR_LOG', BOOL)        # TODO: real name
 
 # --- Positions (read only)
 POSITION_SYMBOLS = {
-    'x': ('.FPOS_X', LREAL),
-    'y': ('.FPOS_Y', LREAL),
-    'z': ('.FPOS_Z', LREAL),
+    'x': ('.GPOSITION.FPOS_X', LREAL),
+    'y': ('.GPOSITION.FPOS_Y', LREAL),
+    'z': ('.GPOSITION.FPOS_Z', LREAL),
 }
 
 # --- Jog (momentary)
 JOG_SYMBOLS = {
-    ('x', 'plus'):  ('.BJOG_X_PLUS', BOOL),
-    ('x', 'minus'): ('.BJOG_X_MINUS', BOOL),
-    ('y', 'plus'):  ('.BJOG_Y_PLUS', BOOL),
-    ('y', 'minus'): ('.BJOG_Y_MINUS', BOOL),
-    ('z', 'plus'):  ('.BJOG_Z_PLUS', BOOL),
-    ('z', 'minus'): ('.BJOG_Z_MINUS', BOOL),
+    ('x', 'plus'):  ('.GMANUALCONTROLS.BJOG_X_PLUS', BOOL),
+    ('x', 'minus'): ('.GMANUALCONTROLS.BJOG_X_MINUS', BOOL),
+    ('y', 'plus'):  ('.GMANUALCONTROLS.BJOG_Y_PLUS', BOOL),
+    ('y', 'minus'): ('.GMANUALCONTROLS.BJOG_Y_MINUS', BOOL),
+    ('z', 'plus'):  ('.GMANUALCONTROLS.BJOG_Z_PLUS', BOOL),
+    ('z', 'minus'): ('.GMANUALCONTROLS.BJOG_Z_MINUS', BOOL),
 }
 
 # --- Axis X/Y/Z toggles (latched on/off)
 AXIS_SYMBOLS = {
-    'x': ('.BAXIS_X', BOOL),                 # TODO: real name
-    'y': ('.BAXIS_Y', BOOL),                 # TODO: real name
-    'z': ('.BAXIS_Z', BOOL),                 # TODO: real name
+    'x': ('.GMANUALCONTROLS.BAXIS_X_ENABLE', BOOL),                 # TODO: real name
+    'y': ('.GMANUALCONTROLS.BAXIS_Y_ENABLE', BOOL),                 # TODO: real name
+    'z': ('.GMANUALCONTROLS.BAXIS_Z_ENABLE', BOOL),                 # TODO: real name
 }
 
 # --- Per-axis Reset / Stop (momentary)
 AXIS_ACTION_SYMBOLS = {
-    ('x', 'reset'): ('.BAXIS_RESET_X', BOOL),  # TODO: real name
-    ('x', 'stop'):  ('.BAXIS_STOP_X', BOOL),   # TODO: real name
-    ('y', 'reset'): ('.BAXIS_RESET_Y', BOOL),  # TODO: real name
-    ('y', 'stop'):  ('.BAXIS_STOP_Y', BOOL),   # TODO: real name
-    ('z', 'reset'): ('.BAXIS_RESET_Z', BOOL),  # TODO: real name
-    ('z', 'stop'):  ('.BAXIS_STOP_Z', BOOL),   # TODO: real name
+    ('x', 'reset'): ('.GMANUALCONTROLS.BAXIS_RESET_X', BOOL),  # TODO: real name
+    ('x', 'stop'):  ('.GMANUALCONTROLS.BAXIS_STOP_X', BOOL),   # TODO: real name
+    ('y', 'reset'): ('.GMANUALCONTROLS.BAXIS_RESET_Y', BOOL),  # TODO: real name
+    ('y', 'stop'):  ('.GMANUALCONTROLS.BAXIS_STOP_Y', BOOL),   # TODO: real name
+    ('z', 'reset'): ('.GMANUALCONTROLS.BAXIS_RESET_Z', BOOL),  # TODO: real name
+    ('z', 'stop'):  ('.GMANUALCONTROLS.BAXIS_STOP_Z', BOOL),   # TODO: real name
 }
 
 # --- Settings (Auto tab): Material Thickness, decimal >= 0
@@ -137,9 +137,9 @@ SETTINGS_SYMBOLS = {
 
 # --- Per-axis Speed (Manual tab): whole number 0..100
 SPEED_SYMBOLS = {
-    'x': ('.ISPEED_X', INT),                 # TODO: real name and type
-    'y': ('.ISPEED_Y', INT),                 # TODO: real name and type
-    'z': ('.ISPEED_Z', INT),                 # TODO: real name and type
+    'x': ('.GMANUALCONTROLS.ISPEED_X', INT),                 # TODO: real name and type
+    'y': ('.GMANUALCONTROLS.ISPEED_Y', INT),                 # TODO: real name and type
+    'z': ('.GMANUALCONTROLS.ISPEED_Z', INT),                 # TODO: real name and type
 }
 
 # Everything the poller reads in one bundled request.
