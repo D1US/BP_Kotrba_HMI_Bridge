@@ -137,9 +137,9 @@ SETTINGS_SYMBOLS = {
 
 # --- Per-axis Speed (Manual tab): whole number 0..100
 SPEED_SYMBOLS = {
-    'x': ('.GMANUALCONTROLS.ISPEED_X', INT),                 # TODO: real name and type
-    'y': ('.GMANUALCONTROLS.ISPEED_Y', INT),                 # TODO: real name and type
-    'z': ('.GMANUALCONTROLS.ISPEED_Z', INT),                 # TODO: real name and type
+    'x': ('.GMANUALCONTROLS.lrSPEED_X', LREAL),                 # TODO: real name and type
+    'y': ('.GMANUALCONTROLS.lrSPEED_Y', LREAL),                 # TODO: real name and type
+    'z': ('.GMANUALCONTROLS.lrSPEED_Z', LREAL),                 # TODO: real name and type
 }
 
 # Everything the poller reads in one bundled request.
