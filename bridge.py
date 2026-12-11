@@ -122,17 +122,17 @@ AXIS_SYMBOLS = {
 
 # --- Per-axis Reset / Stop (momentary)
 AXIS_ACTION_SYMBOLS = {
-    ('x', 'reset'): ('.GMANUALCONTROLS.BAXIS_RESET_X', BOOL),  # TODO: real name
-    ('x', 'stop'):  ('.GMANUALCONTROLS.BAXIS_STOP_X', BOOL),   # TODO: real name
-    ('y', 'reset'): ('.GMANUALCONTROLS.BAXIS_RESET_Y', BOOL),  # TODO: real name
-    ('y', 'stop'):  ('.GMANUALCONTROLS.BAXIS_STOP_Y', BOOL),   # TODO: real name
-    ('z', 'reset'): ('.GMANUALCONTROLS.BAXIS_RESET_Z', BOOL),  # TODO: real name
-    ('z', 'stop'):  ('.GMANUALCONTROLS.BAXIS_STOP_Z', BOOL),   # TODO: real name
+    ('x', 'reset'): ('.GMANUALCONTROLS.BAXIS_X_RESET', BOOL),  # TODO: real name
+    ('x', 'stop'):  ('.GMANUALCONTROLS.BAXIS_X_STOP', BOOL),   # TODO: real name
+    ('y', 'reset'): ('.GMANUALCONTROLS.BAXIS_Y_RESET', BOOL),  # TODO: real name
+    ('y', 'stop'):  ('.GMANUALCONTROLS.BAXIS_Y_STOP', BOOL),   # TODO: real name
+    ('z', 'reset'): ('.GMANUALCONTROLS.BAXIS_Z_RESET', BOOL),  # TODO: real name
+    ('z', 'stop'):  ('.GMANUALCONTROLS.BAXIS_Z_STOP', BOOL),   # TODO: real name
 }
 
 # --- Settings (Auto tab): Material Thickness, decimal >= 0
 SETTINGS_SYMBOLS = {
-    'thickness': ('.FTHICKNESS', LREAL),     # TODO: real name (LREAL or REAL)
+    'thickness': ('.GAUTOMATSETTINGS.FTHICKNESS', LREAL),     # TODO: real name (LREAL or REAL)
 }
 
 # --- Per-axis Speed (Manual tab): whole number 0..100
